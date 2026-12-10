@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "size": 150,
+  "grid": "eNrt2tFugzAQRNHs/v9HVw2kxWRtUMGZUXXvU9WXHK0TIHYeDyIi8i6abEy59vzLAvZrWlwLTI3KfZFi13Myby7xOq4vX09LNa7F847SsiLHqkTlrqpZ3x9M5WX+xfr5GJrcdiIc74FERERERES3fNdxQ2U6bKbVW5BGrM2+aIbR6m12GsLnLWWoajdlwgbVbm17oHb7V54qA1a1sx2Oo9KzolaFwRlOcTRhcLBU7GyH/EGh3G53HJWU1R2VUjUYlZA1GJXw6jBUyVidc1TtGo5HJT0cHKkUi1jfAtXTOh6VgHVmVNUaTj1HPIdqDlfX1v/P21XIC005zc2rmQznftWtnrtUE1A54xdWd6gu/t5gxqiyeaP+ATcF1ZMql+8y7LOos66Pq848AAlQx08aEtQhS6UKR9WYpUKNWTpVeqr6rJCqwnBU/WmpVWGI6rDkqpKlV1XfctOgcLos9IblgdqxTEwNK3xQ2/2TJCIiIiIiIiIiIiIiIiL6530BSe1bmQ==",
+  "grid_format": "zlib-base64-u8",
+  "filled": true,
+  "seed": 8,
+  "sea": "top",
+  "wave": "down",
+  "period": 40,
+  "intensity": 1.0,
+  "k": 0.1,
+  "minh": 0,
+  "maxh": 1000,
+  "rock": "mixed",
+  "ruggedness": 66,
+  "relief_algorithm": "v4",
+  "arrows": [],
+  "cur_only": false,
+  "params": {
+    "K_CURR": 1.0,
+    "V_CRIT": 0.15,
+    "CURRENT_RADIUS": 5.0,
+    "V_CARRY": 0.15,
+    "CARRY_ALPHA": 25.0,
+    "DEPOSIT_FRACTION": 0.5,
+    "ANGLE_SIGMA": 30.0,
+    "ENERGY_SIGMA": 0.8,
+    "UNDERCUT_MAX": 3.0,
+    "SAND_HARDNESS": 25.0,
+    "BREAKWATER_INDESTRUCTIBLE": true,
+    "BREAKWATER_HARDNESS": 80.0,
+    "HARD_MIN": 1,
+    "HARD_MAX": 100,
+    "ROCK_MIN": 0.6,
+    "ROCK_MAX": 1.4,
+    "LAYER_WEIGHT": 0.6
+  },
+  "steps": 0,
+  "runs": 0,
+  "thr": 25,
+  "marks": [
+    [
+      9.75,
+      78.0,
+      "1"
+    ],
+    [
+      47.75,
+      101.0,
+      "2"
+    ],
+    [
+      76.5,
+      73.0,
+      "3"
+    ],
+    [
+      92.75,
+      57.75,
+      "4"
+    ],
+    [
+      105.75,
+      42.5,
+      "5"
+    ],
+    [
+      113.0,
+      56.5,
+      "6"
+    ]
+  ],
+  "name": "Острів далеко"
+}
